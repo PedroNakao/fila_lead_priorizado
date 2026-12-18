@@ -1,0 +1,57 @@
+{
+  "fonte": "https://praxianai-raphaelgaudio.github.io/escola-new-tech/catalogo.json",
+  "copiado_em": "2026-12-07",
+  "aviso": "Cópia para o resultado não mudar se as datas da API forem atualizadas. Use esta cópia no golden set.",
+  "cursos": [
+    {
+      "codigo": "NT-101",
+      "nome": "Lógica de Programação do Zero",
+      "proxima_turma": "2026-12-01"
+    },
+    {
+      "codigo": "NT-102",
+      "nome": "Python para Iniciantes",
+      "proxima_turma": "2026-12-08"
+    },
+    {
+      "codigo": "NT-201",
+      "nome": "Análise de Dados com Python",
+      "proxima_turma": "2026-12-15"
+    },
+    {
+      "codigo": "NT-202",
+      "nome": "Excel e Power BI para Negócios",
+      "proxima_turma": "2026-12-03"
+    },
+    {
+      "codigo": "NT-301",
+      "nome": "IA Generativa no Trabalho",
+      "proxima_turma": "Início imediato"
+    },
+    {
+      "codigo": "NT-302",
+      "nome": "Automação com n8n",
+      "proxima_turma": "2026-12-22"
+    },
+    {
+      "codigo": "NT-303",
+      "nome": "Desenvolvimento de Agentes de IA",
+      "proxima_turma": "2026-12-29"
+    },
+    {
+      "codigo": "NT-401",
+      "nome": "UX/UI Design Essencial",
+      "proxima_turma": "2026-12-05"
+    },
+    {
+      "codigo": "NT-402",
+      "nome": "Fundamentos de Cibersegurança",
+      "proxima_turma": "2026-12-10"
+    },
+    {
+      "codigo": "NT-501",
+      "nome": "Gestão de Projetos Ágeis",
+      "proxima_turma": "2026-12-02"
+    }
+  ]
+}
